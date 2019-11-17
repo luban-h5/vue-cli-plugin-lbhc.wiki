@@ -1,4 +1,3 @@
-
 ## 自定义组件的入口文件
 * 即打包时候，这个文件是入口文件，即 `webapck` 中的 `entry`
 > 运行 `npm run build` 会把 `index.vue` 或 `index.js` 编译成 `index.umd.js` -发布到 npm 上
@@ -21,7 +20,7 @@ function loadComponent(`component@version`) {
 
 通过 loadComponent(component@version) 来加载自定义组件
 
-  1. 原理是：jsdelivr 为所有发布到 npm 上的 public package 提供了免费 CDN 服务
+  1. 原理是：[jsdelivr](https://github.com/jsdelivr/jsdelivr) 为所有发布到 npm 上的 public package 提供了免费 CDN 服务
   2. 格式：https://cdn.jsdelivr.net/npm/package@version/file
   3. 以加载 jQuery v3.2.1 为例：https://cdn.jsdelivr.net/npm/jquery@3.2.1/dist/jquery.min.js
   4. 回到鲁班的自定义组件中
