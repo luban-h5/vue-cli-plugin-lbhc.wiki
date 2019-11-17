@@ -1,9 +1,9 @@
 ## 自定义组件的入口文件
 * 即打包时候，这个文件是入口文件，即 `webapck` 中的 `entry`
-> 运行 `npm run build` 会把 `index.vue` 或 `index.js` 编译成 `index.umd.js` -发布到 npm 上
+> 运行 `npm run build`，`index.vue` 或 `index.js` 编译成 `index.umd.js` -> 发布到 npm 上
 
 * 如果需要 **自定义属性编辑器** ，可以在同级别目录新建 `editor.vue` 或者 `editor.js`
-> 运行 `npm run build` 会把 `editor.vue` 或 `editor.js` 编译成 `editor.umd.js` -发布到 npm 上
+> 运行 `npm run build`，`editor.vue` 或 `editor.js` 编译成 `editor.umd.js` -> 发布到 npm 上
 
 ## 如何加载
 ```js
