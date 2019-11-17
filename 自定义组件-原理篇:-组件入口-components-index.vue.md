@@ -14,7 +14,7 @@ function loadComponent(`component@version`) {
     script.onload = resolve
     script.type = "text/javascript";
     script.src = `https://cdn.jsdelivr.net/npm/component@version/index.umd.js`;
-    document.getElementsByTagName_r("head")[0].appendChild(script);
+    document.getElementsByTagName("head")[0].appendChild(script);
   })
 }
 ```
